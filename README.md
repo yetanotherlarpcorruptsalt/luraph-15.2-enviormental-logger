@@ -1,5 +1,9 @@
-\<div align="center">
-
+<div align="center">
+SCANS:
+  https://www.virustotal.com/gui/file/ae0e734bf42eff914968a66753b5db0f29fd9237be75e84b69d0f638d60c7c29
+  https://www.virustotal.com/gui/file/c29762d74b9c71678617927e75eb1ac6cc91929c8890f466fd7258056014bdfa
+  https://www.virustotal.com/gui/file/4b556818973664ba40d3f52f1559b442c8e7c115595c4823ed00f2358fb6e93a
+  https://www.virustotal.com/gui/file/e845dc870edaaecbbb77705f9affd9db3a9f761132ae839d81f80bb1b6d0d52e
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Luraph%2015.2%20Deobfuscator&fontAlign=50&fontAlignY=35&fontSize=38&desc=Standalone%20CLI%20%E2%80%A2%20VM%20Lift%20%E2%80%A2%20Static%20Extractor%20%E2%80%A2%20Offline%20Runtime&descAlign=50&descAlignY=60" />
 
 <a href="#">
