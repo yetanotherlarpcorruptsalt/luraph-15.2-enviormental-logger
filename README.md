@@ -50,5 +50,5 @@ node .\deob.js "C:\Scripts\input.lua" -o "C:\Scripts\result.luau"
 .\deob.cmd "C:\Scripts\input.lua" -o "C:\Scripts\result.luau"
 ```
 <p align="center">
-  <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)" alt="Footer Wave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer Wave" />
 </p>
